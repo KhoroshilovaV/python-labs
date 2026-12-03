@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Конференция по IT", "category": "образование", "amount": 120, "completed": false},
+  {"id": 2, "title": "Весенний субботник", "category": "экология", "amount": 45, "completed": true},
+  {"id": 3, "title": "Хакатон", "category": "образование", "amount": 80, "completed": false},
+  {"id": 4, "title": "Сбор макулатуры", "category": "экология", "amount": 30, "completed": true}
+]
